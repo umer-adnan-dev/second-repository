@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#">My Daily Tasks</a>
+      <p>Plan your day, one task at a time.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome-section">
+      <div>
+        <p class="eyebrow">PERSONAL TASK MANAGER</p>
+        <h1>My Daily Tasks</h1>
+        <p class="intro">Keep your important work organized and stay on track.</p>
+      </div>
+      <div class="date-card">
+        <span class="date-label">YOUR WORKSPACE</span>
+        <strong>Daily Planner</strong>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="add-task-heading">
+      <h2 id="add-task-heading">Add a new task</h2>
+      <form class="task-form">
+        <div class="form-field task-title-field">
+          <label for="task-title">Task title</label>
+          <input type="text" id="task-title" name="task-title" placeholder="e.g. Complete HTML assignment">
+        </div>
+        <div class="form-field">
+          <label for="due-date">Due date</label>
+          <input type="date" id="due-date" name="due-date">
+        </div>
+        <div class="form-field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="">Choose priority</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button class="add-button" type="button">+ Add Task</button>
+      </form>
+      <p class="note">This is a static design. Form controls are for layout practice only.</p>
+    </section>
+
+    <section class="task-section" aria-labelledby="tasks-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR CHECKLIST</p>
+          <h2 id="tasks-heading">Today's tasks</h2>
+        </div>
+        <span class="task-count">05 tasks</span>
+      </div>
+
+      <nav class="filters" aria-label="Task filters">
+        <button class="filter-button active-filter" type="button">All</button>
+        <button class="filter-button" type="button">Active</button>
+        <button class="filter-button" type="button">Completed</button>
+      </nav>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox" id="task-1">
+          <label class="task-details" for="task-1">
+            <span class="task-name">Review HTML semantic elements</span>
+            <span class="task-meta"><span class="priority high">High</span><span>Due: 27 Dec 2026</span></span>
+          </label>
+          <div class="task-actions"><button type="button" class="edit-button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task-2">
+          <label class="task-details" for="task-2">
+            <span class="task-name">Practice CSS Flexbox</span>
+            <span class="task-meta"><span class="priority medium">Medium</span><span>Due: 28 Dec 2026</span></span>
+          </label>
+          <div class="task-actions"><button type="button" class="edit-button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" id="task-3" checked>
+          <label class="task-details" for="task-3">
+            <span class="task-name">Organize project folders</span>
+            <span class="task-meta"><span class="priority low">Low</span><span>Due: 25 Dec 2026</span></span>
+          </label>
+          <div class="task-actions"><button type="button" class="edit-button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task-4">
+          <label class="task-details" for="task-4">
+            <span class="task-name">Write the project README</span>
+            <span class="task-meta"><span class="priority medium">Medium</span><span>Due: 29 Dec 2026</span></span>
+          </label>
+          <div class="task-actions"><button type="button" class="edit-button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task-5">
+          <label class="task-details" for="task-5">
+            <span class="task-name">Check the page on mobile</span>
+            <span class="task-meta"><span class="priority low">Low</span><span>Due: 30 Dec 2026</span></span>
+          </label>
+          <div class="task-actions"><button type="button" class="edit-button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>My Daily Tasks · Stay organized and make progress every day.</p>
+  </footer>
+</body>
+</html>
