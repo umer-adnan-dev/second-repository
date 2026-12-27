@@ -333,9 +333,15 @@ button {
 
 @media (max-width: 480px) {
   /* Keep touch controls comfortable on narrow screens. */
-  .form-field input, .form-field select {
+  .form-field input,
+  .form-field select {
     min-height: 44px;
   }
+
+  .task-actions button {
+    min-height: 32px;
+  }
+}
 
   .container {
     width: min(100% - 24px, 1050px);
